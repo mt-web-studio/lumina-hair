@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ご予約・お問い合わせ｜LUMINA HAIR</title>
+<meta name="description" content="LUMINA HAIRへのご予約・お問い合わせフォームです。ご希望のメニューや日時をお知らせください。">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a href="index.html" class="logo">LUMINA HAIR<span class="logo__sub">Private Hair Salon</span></a>
+    <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="メニューを開閉する">
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="サイト内ナビゲーション">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="index.html">トップ</a></li>
+        <li><a class="site-nav__link" href="menu.html">メニュー</a></li>
+        <li><a class="site-nav__link" href="staff.html">スタイリスト</a></li>
+        <li><a class="site-nav__link" href="contact.html">ご予約・お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section">
+    <div class="container">
+      <div class="section__header">
+        <span class="section-label">Reservation</span>
+        <h1>ご予約・お問い合わせ</h1>
+        <p>ご希望のメニューや日時をお知らせください。担当スタイリストよりご連絡いたします。</p>
+      </div>
+
+      <div class="contact-layout">
+        <div>
+          <p class="contact-note">
+            本サイトはポートフォリオ用に制作された架空店舗のサイトです。このフォームからの送信は実際には行われません。
+          </p>
+
+          <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+
+          <form id="contactForm" novalidate>
+            <div class="form-field">
+              <label for="name">お名前<span class="required" aria-hidden="true">必須</span></label>
+              <input type="text" id="name" name="name" autocomplete="name" required aria-required="true" aria-describedby="nameError">
+              <span id="nameError" class="form-error" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="email">メールアドレス<span class="required" aria-hidden="true">必須</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-required="true" aria-describedby="emailError">
+              <span id="emailError" class="form-error" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="phone">電話番号<span class="required" aria-hidden="true">必須</span></label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" required aria-required="true" aria-describedby="phoneError">
+              <span id="phoneError" class="form-error" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="menu">ご希望メニュー<span class="required" aria-hidden="true">必須</span></label>
+              <select id="menu" name="menu" required aria-required="true" aria-describedby="menuError">
+                <option value="">選択してください</option>
+                <optgroup label="Cut">
+                  <option value="カット">カット</option>
+                  <option value="前髪カット">前髪カット</option>
+                </optgroup>
+                <optgroup label="Color">
+                  <option value="ワンカラー">ワンカラー</option>
+                  <option value="リタッチ">リタッチ</option>
+                  <option value="ハイライト">ハイライト</option>
+                </optgroup>
+                <optgroup label="Perm">
+                  <option value="ナチュラルパーマ">ナチュラルパーマ</option>
+                  <option value="デジタルパーマ">デジタルパーマ</option>
+                </optgroup>
+                <optgroup label="Treatment">
+                  <option value="ベーシックトリートメント">ベーシックトリートメント</option>
+                  <option value="プレミアムトリートメント">プレミアムトリートメント</option>
+                </optgroup>
+                <option value="その他・相談したい">その他・相談したい</option>
+              </select>
+              <span id="menuError" class="form-error" role="alert"></span>
+            </div>
+
+            <fieldset class="form-fieldset">
+              <legend>ご希望日時<span class="required" aria-hidden="true">必須</span></legend>
+              <div class="form-fieldset__row">
+                <div class="form-field">
+                  <label for="date" class="visually-hidden">ご希望日</label>
+                  <input type="date" id="date" name="date" required aria-required="true" aria-describedby="dateError">
+                  <span id="dateError" class="form-error" role="alert"></span>
+                </div>
+                <div class="form-field">
+                  <label for="time" class="visually-hidden">ご希望時間</label>
+                  <input type="time" id="time" name="time" required aria-required="true" aria-describedby="timeError">
+                  <span id="timeError" class="form-error" role="alert"></span>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="form-field">
+              <label for="message">メッセージ（任意）</label>
+              <textarea id="message" name="message"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">送信する</button>
+          </form>
+        </div>
+
+        <dl class="info-rows">
+          <div class="info-row">
+            <dt>電話番号</dt>
+            <dd>03-4567-8901</dd>
+          </div>
+          <div class="info-row">
+            <dt>受付時間</dt>
+            <dd>10:00〜19:00（火曜定休）</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div>
+      <p class="site-footer__logo">LUMINA HAIR</p>
+      <p class="site-footer__meta">東京都桜坂市緑光町2-4-8 ルミナビル3F</p>
+      <p class="site-footer__meta">TEL 03-4567-8901 ／ 10:00〜19:00（火曜定休）</p>
+    </div>
+    <nav class="site-footer__nav" aria-label="フッターナビゲーション">
+      <a href="index.html">トップ</a>
+      <a href="menu.html">メニュー</a>
+      <a href="staff.html">スタイリスト</a>
+      <a href="contact.html">ご予約・お問い合わせ</a>
+    </nav>
+  </div>
+  <div class="container">
+    <p class="site-footer__copyright">このサロンは架空の店舗であり、ポートフォリオ用に制作されたサイトです。 &copy; 2026 LUMINA HAIR</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
